@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/clariandns/trs-conditionnement/actions/workflows/tests.yml/badge.svg)](https://github.com/clariandns/trs-conditionnement/actions/workflows/tests.yml)
 
-![Le dashboard : les quatre taux et le TRS par jour face à l'objectif](docs/capture.jpg)
+![Le dashboard : les quatre taux et le TRS par jour face à l'objectif](docs/capture.png)
 
 Un indicateur de production ne vaut que ce que valent ses données. Ce projet calcule le TRS (taux de rendement synthétique) d'une ligne de conditionnement, mais seulement après avoir contrôlé chaque ligne de données par rapport à un dictionnaire de données. Les lignes douteuses sont mises en quarantaine et affichées, pas corrigées en silence.
 
