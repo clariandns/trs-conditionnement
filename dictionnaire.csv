@@ -1,0 +1,10 @@
+colonne,type,unite,min,max,obligatoire,description,proprietaire
+horodatage,date et heure,,,,1,Début de l'heure de production (clé unique),Production
+poste,texte,,,,1,Équipe en poste : Matin / Après-midi / Nuit,Production
+produit,texte,,,,1,Format conditionné pendant l'heure,Méthodes
+temps_ouverture_min,entier,min,0,60,1,Temps requis : heure moins les pauses planifiées,Production
+temps_arret_min,entier,min,0,,1,Arrêts non planifiés pendant l'heure,Maintenance
+cause_arret,texte,,,,0,Cause principale de l'arrêt (vide si aucun arrêt),Maintenance
+cadence_nominale_uph,entier,unités/h,1,,1,Cadence de référence du format,Méthodes
+unites_produites,entier,unités,0,,1,Unités sorties de ligne (bonnes et mauvaises),Production
+unites_rebut,entier,unités,0,,1,Unités rejetées au contrôle,Qualité
